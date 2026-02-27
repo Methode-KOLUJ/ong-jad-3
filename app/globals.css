@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+body,
+html {
+  overflow-x: hidden;
+}
+
 @variant dark (&:where(.dark, .dark *));
 
 
